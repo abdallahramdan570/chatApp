@@ -1,0 +1,24 @@
+# Force Dart as the main language
+*.dart linguist-detectable=true
+
+# Ignore platform-specific generated files
+android/** linguist-vendored
+ios/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+linux/** linguist-vendored
+
+# Ignore build files and CMake
+CMakeLists.txt linguist-vendored
+*.cmake linguist-vendored
+
+# Ignore Swift / Objective-C files from iOS
+*.swift linguist-vendored
+*.m linguist-vendored
+*.h linguist-vendored
+
+# Ignore C++ auto-generated files
+*.cc linguist-vendored
+*.cpp linguist-vendored
+*.c linguist-vendored
+*.h linguist-vendored
